@@ -1,0 +1,27 @@
+{
+  "title": "Hadamard matrices over noncommutative algebras",
+  "description": "<p>Preprint (86 pages, PDF, LaTeX source and computational checks).</p><p>We study Hadamard matrices over a C*-algebra. The two ways of dividing one row by another can lead to different quantum permutation groups already at order 4. We compute Hopf images for Diţă deformations of Fourier matrices. For dephased matrices whose entries commute along each row and each column, we extend Haagerup’s classification at order 5. In the real case we determine the possible circulant orders under three sets of axioms and relate quantum cliques in the sign cube to quantum colorings of the sphere.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Codex"
+    }
+  ],
+  "keywords": [
+    "Hadamard matrices",
+    "C*-algebras",
+    "quantum permutation groups",
+    "Hopf images",
+    "Diţă deformations",
+    "Pauli–Weyl model",
+    "circulant Hadamard matrices",
+    "quantum colorings"
+  ]
+}
+
